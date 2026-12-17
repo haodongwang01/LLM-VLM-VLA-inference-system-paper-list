@@ -58,7 +58,7 @@
 
 - **QVLA: Not All Channels Are Equal in Vision-Language-Action Model's Quantization** (ICLR 2026) [[paper]](https://arxiv.org/abs/2602.03782)
 
-- **DyQ-VLA: Temporal-Dynamic-Aware Quantization for Embodied Vision-Language-Action Models** *PKU* (ArXiV 2026.03) [[paper]](https://arxiv.org/abs/2603.07904)
+- **DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness** *PKU* (ArXiV 2026.03) [[paper]](https://arxiv.org/abs/2603.07904)
 
 - **DA-PTQ: Drift-Aware Post-Training Quantization for Efficient Vision-Language-Action Models** (ArXiV 2026.04) [[paper]](https://arxiv.org/abs/2604.11572)
 
